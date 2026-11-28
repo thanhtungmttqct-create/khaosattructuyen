@@ -1,0 +1,18 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Khảo sát trực tuyến</title>
+<style>
+  html,body{margin:0;padding:0;height:100%;overflow:hidden;background:#fff}
+  iframe{border:0;width:100%;height:100%;display:block}
+</style>
+</head>
+<body>
+  <iframe src="https://script.google.com/macros/s/AKfycbyg5W6h9-kV-R0iRg60NB7UnVw8ZCQL4rWX5U9IQv23AfCwdDKD8A-Oy1txiGHszV2E0g/exec"
+          title="Khảo sát trực tuyến"
+          allow="geolocation; fullscreen; clipboard-write"
+          allowfullscreen></iframe>
+</body>
+</html>
